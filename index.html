@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ayas İnşaat Mühendislik — Paket Proje, Statik Hesap, EKB Raporu ve Müteahhitlik hizmetleri. Mühendis güvencesiyle, şeffaf süreç, zamanında teslim." />
+  <meta name="theme-color" content="#0A1A2F" />
+  <title>Ayas İnşaat Mühendislik | Güvenin Mühendisliği</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&family=Fraunces:ital,wght@1,400;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__brand" aria-label="Ayas">
+        <span style="animation-delay:.05s">A</span><span style="animation-delay:.15s">Y</span><span style="animation-delay:.25s">A</span><span style="animation-delay:.35s">S</span>
+      </div>
+      <div class="loader__bar"></div>
+    </div>
+  </div>
+
+  <!-- PAGE TRANSITION -->
+  <div class="page-trans" id="pageTrans"></div>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand" aria-label="Ayas İnşaat Mühendislik">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38">
+            <path d="M20 4 L36 34 H4 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M14 24 H26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>AYAS</strong>
+          <small>İnşaat Mühendislik</small>
+        </span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Menü" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html" data-page="index">Anasayfa</a></li>
+        <li><a href="hakkimizda.html" data-page="hakkimizda">Hakkımızda</a></li>
+        <li><a href="hizmetler.html" data-page="hizmetler">Hizmetler</a></li>
+        <li><a href="projeler.html" data-page="projeler">Projeler</a></li>
+        <li><a href="iletisim.html" class="nav__cta magnetic">Teklif Al</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="container hero__content">
+      <span class="eyebrow">Mühendislik · Proje · Müteahhitlik</span>
+      <h1 class="hero__title">
+        <span class="word"><span>Sağlam</span></span>
+        <span class="word"><span>temeller,</span></span>
+        <br>
+        <span class="word"><span class="accent">güvenilir</span></span>
+        <span class="word"><span>yapılar.</span></span>
+      </h1>
+      <p class="hero__lede">
+        Ayas İnşaat Mühendislik; uygulama projesi, statik hesap, EKB raporlama
+        ve müteahhitlik hizmetlerinde mühendislik disiplinini saha tecrübesiyle
+        birleştirir. Tek muhatap, şeffaf süreç, sözleşmeli teslim.
+      </p>
+      <div class="hero__cta">
+        <a href="iletisim.html" class="btn btn--primary magnetic">
+          Ücretsiz Keşif Talep Et
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="hizmetler.html" class="btn btn--ghost">Hizmetlerimiz</a>
+      </div>
+
+      <div class="hero__badges">
+        <div class="hero__badge">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>
+          İMO Üyesi Mühendis
+        </div>
+        <div class="hero__badge">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+          Bakanlık Onaylı EKB Uzmanı
+        </div>
+        <div class="hero__badge">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          YMYB (Yapı Müteahhitliği Yetki Belgesi)
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__meta" aria-hidden="true">EST. <span style="color:var(--gold)">2024</span></div>
+
+    <a href="#stats" class="hero__scroll" aria-label="Aşağı kaydır">Kaydır</a>
+  </header>
+
+  <!-- MARQUEE BAND -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__item">Paket Proje</span>
+      <span class="marquee__item">Statik Hesap</span>
+      <span class="marquee__item">EKB Raporu</span>
+      <span class="marquee__item">Müteahhitlik</span>
+      <span class="marquee__item">Mühendislik Güvencesi</span>
+      <span class="marquee__item">Paket Proje</span>
+      <span class="marquee__item">Statik Hesap</span>
+      <span class="marquee__item">EKB Raporu</span>
+      <span class="marquee__item">Müteahhitlik</span>
+      <span class="marquee__item">Mühendislik Güvencesi</span>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <section class="stats" id="stats" aria-label="Şirket istatistikleri">
+    <div class="container stats__grid">
+      <div class="stat">
+        <div class="stat__num" data-count="12">0</div>
+        <div class="stat__suffix">+</div>
+        <div class="stat__label">Yıllık Mühendislik Deneyimi</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num" data-count="80">0</div>
+        <div class="stat__suffix">+</div>
+        <div class="stat__label">Düzenlenen Teknik Rapor</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num" data-count="35">0</div>
+        <div class="stat__suffix">+</div>
+        <div class="stat__label">Tamamlanan Proje</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num" data-count="100">0</div>
+        <div class="stat__suffix">%</div>
+        <div class="stat__label">Müşteri Memnuniyeti</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT TEASER -->
+  <section class="section">
+    <div class="container teaser">
+      <div class="teaser__media">
+        <div class="teaser__img teaser__img--1 image-reveal" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="teaser__img teaser__img--2 image-reveal" style="background-image:url('https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=700&q=80')"></div>
+        <div class="teaser__badge">
+          <strong>12+</strong>
+          <span>Yıllık tecrübe</span>
+        </div>
+      </div>
+      <div class="teaser__text">
+        <span class="eyebrow">Hakkımızda</span>
+        <h2>Her projenin arkasında bir mühendisin <span class="serif">imzası</span> vardır.</h2>
+        <p class="lede">
+          Ayas İnşaat Mühendislik, kurucusu <strong>İnş. Müh. [Adınız Soyadınız]</strong>
+          tarafından mühendislik disiplinini saha pratiğiyle birleştirme vizyonuyla kurulmuştur.
+          Tek muhatap, şeffaf süreç ve teknik güvence ile çalışırız.
+        </p>
+
+        <ul class="teaser__list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+            <div>
+              <strong>Bakanlık onaylı uzmanlık</strong>
+              <span>EKB ve müteahhitlik yetki belgesi, İnşaat Mühendisleri Odası kaydı.</span>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+            <div>
+              <strong>Tek elden paket proje</strong>
+              <span>Mimari, statik, mekanik ve elektrik projeleri tek koordinasyon altında.</span>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+            <div>
+              <strong>Sözleşmeli teslim garantisi</strong>
+              <span>Tarih, bütçe ve kapsam yazılı sözleşme ile teminat altına alınır.</span>
+            </div>
+          </li>
+        </ul>
+
+        <a href="hakkimizda.html" class="link">Daha Fazla Bilgi
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section section--dark" id="hizmetler">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow eyebrow--center">Hizmetlerimiz</span>
+        <h2>Mühendislikten <span class="serif">taahhüde</span> kadar tek bir muhatap.</h2>
+        <p>Projeniz ister bir kalemden başlasın, ister anahtar teslime kadar uzansın — tüm uzmanlık bir çatı altında.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="service" data-num="01">
+          <div class="service__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9M15 9v12"/></svg>
+          </div>
+          <h3>Paket Proje</h3>
+          <p>Uygulama projeleri — mimari, statik, mekanik ve elektrik projeleri tek koordinasyon, tek teslim.</p>
+          <a href="hizmetler.html#paket-proje" class="service__link">
+            İncele
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="service" data-num="02">
+          <div class="service__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 14l3-3 4 4 5-6"/><circle cx="7" cy="14" r="1.5"/><circle cx="14" cy="15" r="1.5"/><circle cx="19" cy="9" r="1.5"/></svg>
+          </div>
+          <h3>Statik Hesap</h3>
+          <p>Teknik hesaplamalar — taşıyıcı sistem analizi, deprem hesabı, performans değerlendirmesi ve güçlendirme.</p>
+          <a href="hizmetler.html#statik-hesap" class="service__link">
+            İncele
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="service" data-num="03">
+          <div class="service__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6M9 9h2"/></svg>
+          </div>
+          <h3>EKB Raporu</h3>
+          <p>Enerji Kimlik Belgesi ve teknik danışmanlık — bina enerji performansı, bağımsız teknik raporlama.</p>
+          <a href="hizmetler.html#ekb-raporu" class="service__link">
+            İncele
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+        <article class="service" data-num="04">
+          <div class="service__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/><path d="M9 11h1M14 11h1"/></svg>
+          </div>
+          <h3>Müteahhitlik</h3>
+          <p>Taahhüt hizmetleri — kaba inşaattan anahtar teslime, tadilat ve renovasyon işlerine kadar uygulama.</p>
+          <a href="hizmetler.html#muteahhitlik" class="service__link">
+            İncele
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process section" id="surec">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow eyebrow--center">Çalışma Sürecimiz</span>
+        <h2>Şeffaf ve <span class="serif">öngörülebilir</span> bir süreç.</h2>
+        <p>Hiçbir aşamada karanlıkta kalmazsınız. Her adımda bilgi, her adımda imza.</p>
+      </div>
+
+      <div class="process__grid">
+        <div class="step">
+          <div class="step__num">01</div>
+          <h3>Ücretsiz Keşif</h3>
+          <p>Arsanıza veya mevcut yapınıza geliyoruz; ihtiyaçlarınızı dinliyor, ön analiz yapıyoruz.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">02</div>
+          <h3>Proje &amp; Teklif</h3>
+          <p>Hizmet kapsamına göre teknik proje veya hesap hazırlanır, kalem kalem net teklif sunulur.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">03</div>
+          <h3>Sözleşme</h3>
+          <p>İş takvimi, ödeme planı ve teminatlar avukat onaylı sözleşmeyle yazılı garantilenir.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">04</div>
+          <h3>Üretim &amp; Teslim</h3>
+          <p>Mühendis denetiminde uygulama, ilerleme raporları, eksiksiz teslim ve garanti.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS TEASER -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow eyebrow--center">Referans Projeler</span>
+        <h2>Tasarladığımız her metrekare bir <span class="serif">vaattir</span>.</h2>
+        <p>Tamamlanan ve devam eden projelerimizden bir seçki.</p>
+      </div>
+
+      <div class="projects__grid">
+
+        <article class="project" data-cat="paket-proje">
+          <div class="project__img">
+            <div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80')"></div>
+            <div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          </div>
+          <div class="project__body">
+            <span class="project__tag">Paket Proje</span>
+            <h3>Korusu Park Villaları</h3>
+            <p><span>Konum:</span> İzmir, Çeşme</p>
+            <p><span>Kapsam:</span> 8 villa · mimari + statik + mep</p>
+            <p><span>Yıl:</span> 2025</p>
+          </div>
+        </article>
+
+        <article class="project" data-cat="statik-hesap">
+          <div class="project__img">
+            <div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80')"></div>
+            <div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          </div>
+          <div class="project__body">
+            <span class="project__tag">Statik Hesap</span>
+            <h3>Meridyen İş Merkezi</h3>
+            <p><span>Konum:</span> Ankara, Çankaya</p>
+            <p><span>Kapsam:</span> 12 katlı · taşıyıcı sistem analizi</p>
+            <p><span>Yıl:</span> 2024</p>
+          </div>
+        </article>
+
+        <article class="project" data-cat="muteahhitlik">
+          <div class="project__img">
+            <div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80')"></div>
+            <div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          </div>
+          <div class="project__body">
+            <span class="project__tag">Müteahhitlik</span>
+            <h3>Liman Rezidans</h3>
+            <p><span>Konum:</span> İstanbul, Beykoz</p>
+            <p><span>Kapsam:</span> 96 daire · anahtar teslim</p>
+            <p><span>Yıl:</span> Devam ediyor</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div style="text-align:center;margin-top:48px">
+        <a href="projeler.html" class="btn btn--dark magnetic">
+          Tüm Projeleri Gör
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why section" id="neden-biz">
+    <div class="container why__grid">
+      <div class="why__text">
+        <span class="eyebrow">Neden Ayas?</span>
+        <h2>Sözünün arkasında durmak en değerli <span class="serif">sermayedir</span>.</h2>
+        <p class="lede">
+          Geçici bir iş değil, uzun soluklu bir marka kurma yolundayız.
+          Bu yüzden her detayda kalite, şeffaflık ve teknik güvence ile çalışırız.
+        </p>
+      </div>
+
+      <div class="why__cards">
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 7v5c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V7l-9-5z"/><path d="M9 12l2 2 4-4"/></svg>
+          <h3>Mühendislik Güvencesi</h3>
+          <p>Diplomalı inşaat mühendisi sorumluluğunda; oda kayıtlı, yetki belgeli proje ve uygulama.</p>
+        </div>
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13l2 2 4-4"/></svg>
+          <h3>Yazılı Garanti</h3>
+          <p>Müteahhitlikte 10 yıl taşıyıcı sistem, 2 yıl ince işçilik garantisi. Projede revizyon dahil.</p>
+        </div>
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <h3>Zamanında Teslim</h3>
+          <p>Sözleşmedeki tarih kesin tarihtir. Gecikme bizim için cezai şarttır, sizin için garanti.</p>
+        </div>
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M8 15h3"/></svg>
+          <h3>Şeffaf Bütçe</h3>
+          <p>Tüm harcamalar dökümlü ve raporlu; gizli kalem, sürpriz fatura yoktur.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK MARQUEE -->
+  <div class="marquee marquee--dark" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__item">Kalite</span>
+      <span class="marquee__item">Güven</span>
+      <span class="marquee__item">Şeffaflık</span>
+      <span class="marquee__item">Mühendislik</span>
+      <span class="marquee__item">Güvenlik</span>
+      <span class="marquee__item">Kalite</span>
+      <span class="marquee__item">Güven</span>
+      <span class="marquee__item">Şeffaflık</span>
+      <span class="marquee__item">Mühendislik</span>
+      <span class="marquee__item">Güvenlik</span>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section section--dark">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow eyebrow--center">Müşterilerimiz Diyor ki</span>
+        <h2>Bizi en iyi <span class="serif">onlar</span> anlatır.</h2>
+      </div>
+
+      <div class="testimonials__carousel">
+        <div class="testimonials__track">
+          <figure class="quote">
+            <svg class="quote__mark" viewBox="0 0 24 24" width="40" height="40" fill="currentColor"><path d="M9 7H5a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a2 2 0 0 1-2 2H4v2h1a4 4 0 0 0 4-4V7zm12 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a2 2 0 0 1-2 2h-1v2h1a4 4 0 0 0 4-4V7z"/></svg>
+            <blockquote>
+              Statik hesap raporumuzu sadece 5 iş günü içinde, sorularımıza tek tek belgeyle yanıt vererek teslim aldık. Tam bir mühendislik tecrübesi.
+            </blockquote>
+            <figcaption>
+              <div class="quote__avatar">M</div>
+              <div><strong>Mehmet K.</strong><span>Mimar · Çeşme</span></div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote">
+            <svg class="quote__mark" viewBox="0 0 24 24" width="40" height="40" fill="currentColor"><path d="M9 7H5a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a2 2 0 0 1-2 2H4v2h1a4 4 0 0 0 4-4V7zm12 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a2 2 0 0 1-2 2h-1v2h1a4 4 0 0 0 4-4V7z"/></svg>
+            <blockquote>
+              Mimari + statik + mekanik tek paket geldiği için ruhsat sürecinde hiç koordinasyon problemi yaşamadık. Tek muhataplı çalışmak çok değerli.
+            </blockquote>
+            <figcaption>
+              <div class="quote__avatar">A</div>
+              <div><strong>Ayşe T.</strong><span>Yatırımcı · İstanbul</span></div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote">
+            <svg class="quote__mark" viewBox="0 0 24 24" width="40" height="40" fill="currentColor"><path d="M9 7H5a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a2 2 0 0 1-2 2H4v2h1a4 4 0 0 0 4-4V7zm12 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a2 2 0 0 1-2 2h-1v2h1a4 4 0 0 0 4-4V7z"/></svg>
+            <blockquote>
+              Müteahhitlik sözleşmesinde belirtilen tarihte, belirtilen bütçede, vaad edilen kalitede anahtarı teslim aldık. Söz veriliyorsa tutuluyor.
+            </blockquote>
+            <figcaption>
+              <div class="quote__avatar">B</div>
+              <div><strong>Burak D.</strong><span>İş yeri sahibi · Gebze</span></div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote">
+            <svg class="quote__mark" viewBox="0 0 24 24" width="40" height="40" fill="currentColor"><path d="M9 7H5a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a2 2 0 0 1-2 2H4v2h1a4 4 0 0 0 4-4V7zm12 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a2 2 0 0 1-2 2h-1v2h1a4 4 0 0 0 4-4V7z"/></svg>
+            <blockquote>
+              Apartmanımız için EKB ve güçlendirme raporlarını birlikte aldık. Süreç boyunca aklımıza takılan her şeyi açıklayacak vakit ayırdılar.
+            </blockquote>
+            <figcaption>
+              <div class="quote__avatar">S</div>
+              <div><strong>Selin Y.</strong><span>Yönetici · Kadıköy</span></div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="testimonials__nav">
+          <button data-car="prev" aria-label="Önceki">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          </button>
+          <button data-car="next" aria-label="Sonraki">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="cta-band__bg"></div>
+    <div class="container cta-band__inner">
+      <span class="eyebrow eyebrow--center">Projenizi Konuşalım</span>
+      <h2>Bir paket proje, statik hesap ya da müteahhitlik teklifi mi gerekiyor?</h2>
+      <p>Ücretsiz keşif ve ön bütçe için 24 saat içinde dönüş yapıyoruz.</p>
+      <div class="cta-band__buttons">
+        <a href="iletisim.html" class="btn btn--primary magnetic">
+          Teklif Al
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="tel:+905555555555" class="btn btn--ghost">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92V21a1 1 0 0 1-1.1 1 19 19 0 0 1-8.3-3 19 19 0 0 1-6-6A19 19 0 0 1 3.6 4.6 1 1 0 0 1 4.6 3.5h4.1a1 1 0 0 1 1 .8 12 12 0 0 0 .7 2.8 1 1 0 0 1-.2 1L8.1 9.9a16 16 0 0 0 6 6l1.8-2.1a1 1 0 0 1 1-.2 12 12 0 0 0 2.8.7 1 1 0 0 1 .8 1z"/></svg>
+          Hemen Ara
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+
+      <div class="footer__col">
+        <a href="index.html" class="brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="36" height="36">
+              <path d="M20 4 L36 34 H4 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M14 24 H26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <strong>AYAS</strong>
+            <small>İnşaat Mühendislik</small>
+          </span>
+        </a>
+        <p>Mühendislik disiplininin ve saha tecrübesinin buluştuğu yer. Sağlam yapı, güvenli yarın.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Hizmetler</h4>
+        <ul>
+          <li><a href="hizmetler.html#paket-proje">Paket Proje</a></li>
+          <li><a href="hizmetler.html#statik-hesap">Statik Hesap</a></li>
+          <li><a href="hizmetler.html#ekb-raporu">EKB Raporu</a></li>
+          <li><a href="hizmetler.html#muteahhitlik">Müteahhitlik</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Kurumsal</h4>
+        <ul>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="projeler.html">Projeler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+          <li><a href="kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="kvkk.html#m10">Çerez Politikası</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>İletişim &amp; Yasal</h4>
+        <ul class="footer__legal">
+          <li>📞 +90 555 555 55 55</li>
+          <li>✉ info@ayasinsaatmuhendislik.com</li>
+          <li>📍 [Adres satırı 1], [İlçe] / [İl]</li>
+          <li>Ticaret Unvanı: [Ayas İnşaat Mühendislik Ltd. Şti.]</li>
+          <li>MERSİS No: [0000-0000-0000-0000]</li>
+          <li>İMO Sicil No: [00000] · YMYB No: [0000000]</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <small>© <span id="year"></span> Ayas İnşaat Mühendislik. Tüm hakları saklıdır.</small>
+      <small>Designed with precision.</small>
+    </div>
+  </footer>
+
+  <a href="#hero" class="to-top" id="toTop" aria-label="Yukarı çık">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ayas İnşaat Mühendislik referans projeleri — Paket Proje, Statik Hesap, EKB Raporu ve Müteahhitlik çalışmaları." />
+  <meta name="theme-color" content="#0A1A2F" />
+  <title>Projeler · Ayas İnşaat Mühendislik</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&family=Fraunces:ital,wght@1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__brand"><span style="animation-delay:.05s">A</span><span style="animation-delay:.15s">Y</span><span style="animation-delay:.25s">A</span><span style="animation-delay:.35s">S</span></div>
+      <div class="loader__bar"></div>
+    </div>
+  </div>
+
+  <div class="page-trans" id="pageTrans"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="nav scrolled" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark"><svg viewBox="0 0 40 40" width="38" height="38"><path d="M20 4 L36 34 H4 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 24 H26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+        <span class="brand__text"><strong>AYAS</strong><small>İnşaat Mühendislik</small></span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html" data-page="index">Anasayfa</a></li>
+        <li><a href="hakkimizda.html" data-page="hakkimizda">Hakkımızda</a></li>
+        <li><a href="hizmetler.html" data-page="hizmetler">Hizmetler</a></li>
+        <li><a href="projeler.html" data-page="projeler">Projeler</a></li>
+        <li><a href="iletisim.html" class="nav__cta magnetic">Teklif Al</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- SUBHERO -->
+  <section class="subhero">
+    <div class="subhero__bg" style="background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80')"></div>
+    <div class="subhero__overlay"></div>
+    <div class="container subhero__inner">
+      <div class="crumbs">
+        <a href="index.html">Anasayfa</a> › <span>Projeler</span>
+      </div>
+      <span class="eyebrow">Referans Çalışmalar</span>
+      <h1>Her metrekare bir <span class="serif">vaat</span>, her vaat bir referans.</h1>
+      <p>Tamamlanan ve devam eden projelerimizden bir seçki. Hizmet türüne göre filtreleyerek inceleyebilirsiniz.</p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section">
+    <div class="container">
+
+      <div class="filter">
+        <button class="active" data-filter="all">Tümü</button>
+        <button data-filter="paket-proje">Paket Proje</button>
+        <button data-filter="statik-hesap">Statik Hesap</button>
+        <button data-filter="ekb-raporu">EKB Raporu</button>
+        <button data-filter="muteahhitlik">Müteahhitlik</button>
+      </div>
+
+      <div class="projects__grid">
+
+        <article class="project" data-cat="paket-proje">
+          <div class="project__img"><div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80')"></div><div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+          <div class="project__body">
+            <span class="project__tag">Paket Proje</span>
+            <h3>Korusu Park Villaları</h3>
+            <p><span>Konum:</span> İzmir, Çeşme</p>
+            <p><span>Kapsam:</span> 8 villa · mimari + statik + mep</p>
+            <p><span>Yıl:</span> 2025</p>
+          </div>
+        </article>
+
+        <article class="project" data-cat="statik-hesap">
+          <div class="project__img"><div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80')"></div><div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+          <div class="project__body">
+            <span class="project__tag">Statik Hesap</span>
+            <h3>Meridyen İş Merkezi</h3>
+            <p><span>Konum:</span> Ankara, Çankaya</p>
+            <p><span>Kapsam:</span> 12 katlı · TBDY-2018 deprem hesabı</p>
+            <p><span>Yıl:</span> 2024</p>
+          </div>
+        </article>
+
+        <article class="project" data-cat="muteahhitlik">
+          <div class="project__img"><div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80')"></div><div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+          <div class="project__body">
+            <span class="project__tag">Müteahhitlik</span>
+            <h3>Liman Rezidans</h3>
+            <p><span>Konum:</span> İstanbul, Beykoz</p>
+            <p><span>Kapsam:</span> 96 daire · anahtar teslim</p>
+            <p><span>Yıl:</span> Devam ediyor</p>
+          </div>
+        </article>
+
+        <article class="project" data-cat="ekb-raporu">
+          <div class="project__img"><div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80')"></div><div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+          <div class="project__body">
+            <span class="project__tag">EKB Raporu</span>
+            <h3>Yıldız Sitesi EKB</h3>
+            <p><span>Konum:</span> Bursa, Nilüfer</p>
+            <p><span>Kapsam:</span> 4 blok · toplu EKB raporlaması</p>
+            <p><span>Yıl:</span> 2024</p>
+          </div>
+        </article>
+
+        <article class="project" data-cat="muteahhitlik">
+          <div class="project__img"><div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=900&q=80')"></div><div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+          <div class="project__body">
+            <span class="project__tag">Müteahhitlik</span>
+            <h3>Tarihi Han Restorasyonu</h3>
+            <p><span>Konum:</span> Bursa, Osmangazi</p>
+            <p><span>Kapsam:</span> 2.800 m² restorasyon + güçlendirme</p>
+            <p><span>Yıl:</span> 2024</p>
+          </div>
+        </article>
+
+        <article class="project" data-cat="statik-hesap">
+          <div class="project__img"><div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=900&q=80')"></div><div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+          <div class="project__body">
+            <span class="project__tag">Statik Hesap</span>
+            <h3>Polaris Lojistik Deposu</h3>
+            <p><span>Konum:</span> Kocaeli, Gebze</p>
+            <p><span>Kapsam:</span> 32.000 m² çelik · taşıyıcı sistem</p>
+            <p><span>Yıl:</span> 2023</p>
+          </div>
+        </article>
+
+        <article class="project" data-cat="paket-proje">
+          <div class="project__img"><div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80')"></div><div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+          <div class="project__body">
+            <span class="project__tag">Paket Proje</span>
+            <h3>Mavi Plaza AVM</h3>
+            <p><span>Konum:</span> Antalya, Muratpaşa</p>
+            <p><span>Kapsam:</span> 9.500 m² · proje + ruhsat takibi</p>
+            <p><span>Yıl:</span> 2023</p>
+          </div>
+        </article>
+
+        <article class="project" data-cat="ekb-raporu">
+          <div class="project__img"><div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1431576901776-e539bd916ba2?auto=format&fit=crop&w=900&q=80')"></div><div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+          <div class="project__body">
+            <span class="project__tag">EKB Raporu</span>
+            <h3>Yeşilköy Konut Kompleksi</h3>
+            <p><span>Konum:</span> İstanbul, Bakırköy</p>
+            <p><span>Kapsam:</span> 120 daire · A sınıfı EKB</p>
+            <p><span>Yıl:</span> 2025</p>
+          </div>
+        </article>
+
+        <article class="project" data-cat="muteahhitlik">
+          <div class="project__img"><div class="project__img-inner" style="background-image:url('https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=crop&w=900&q=80')"></div><div class="project__overlay"><span>Detay <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+          <div class="project__body">
+            <span class="project__tag">Müteahhitlik</span>
+            <h3>Beyaz Lale Konutları</h3>
+            <p><span>Konum:</span> Eskişehir, Tepebaşı</p>
+            <p><span>Kapsam:</span> 24 daire · anahtar teslim</p>
+            <p><span>Yıl:</span> 2022</p>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="cta-band__bg"></div>
+    <div class="container cta-band__inner">
+      <span class="eyebrow eyebrow--center">Sıradaki Sizin Projeniz</span>
+      <h2>Referans listemize <span class="serif">eklenelim</span>.</h2>
+      <p>Hangi hizmet olursa olsun, 24 saat içinde ücretsiz keşif ve teklif.</p>
+      <div class="cta-band__buttons">
+        <a href="iletisim.html" class="btn btn--primary magnetic">Hemen Teklif Al</a>
+        <a href="hizmetler.html" class="btn btn--ghost">Hizmetlerimiz</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <a href="index.html" class="brand">
+          <span class="brand__mark"><svg viewBox="0 0 40 40" width="36" height="36"><path d="M20 4 L36 34 H4 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 24 H26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+          <span class="brand__text"><strong>AYAS</strong><small>İnşaat Mühendislik</small></span>
+        </a>
+        <p>Mühendislik disiplininin ve saha tecrübesinin buluştuğu yer. Sağlam yapı, güvenli yarın.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col"><h4>Hizmetler</h4><ul>
+        <li><a href="hizmetler.html#paket-proje">Paket Proje</a></li>
+        <li><a href="hizmetler.html#statik-hesap">Statik Hesap</a></li>
+        <li><a href="hizmetler.html#ekb-raporu">EKB Raporu</a></li>
+        <li><a href="hizmetler.html#muteahhitlik">Müteahhitlik</a></li>
+      </ul></div>
+      <div class="footer__col"><h4>Kurumsal</h4><ul>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="projeler.html">Projeler</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="kvkk.html">KVKK Aydınlatma Metni</a></li>
+        <li><a href="kvkk.html#m10">Çerez Politikası</a></li>
+      </ul></div>
+      <div class="footer__col"><h4>İletişim &amp; Yasal</h4><ul class="footer__legal">
+        <li>📞 +90 555 555 55 55</li>
+        <li>✉ info@ayasinsaatmuhendislik.com</li>
+        <li>📍 [Adres satırı 1], [İlçe] / [İl]</li>
+        <li>Ticaret Unvanı: [Ayas İnşaat Mühendislik Ltd. Şti.]</li>
+        <li>MERSİS No: [0000-0000-0000-0000]</li>
+        <li>İMO Sicil No: [00000] · YMYB No: [0000000]</li>
+      </ul></div>
+    </div>
+    <div class="container footer__bottom">
+      <small>© <span id="year"></span> Ayas İnşaat Mühendislik. Tüm hakları saklıdır.</small>
+      <small>Designed with precision.</small>
+    </div>
+  </footer>
+
+  <a href="#" class="to-top" id="toTop" aria-label="Yukarı çık" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

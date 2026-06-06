@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ayas İnşaat Mühendislik KVKK Aydınlatma Metni — 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında bilgilendirme." />
+  <meta name="robots" content="noindex,follow" />
+  <meta name="theme-color" content="#0A1A2F" />
+  <title>KVKK Aydınlatma Metni · Ayas İnşaat Mühendislik</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&family=Fraunces:ital,wght@1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    /* KVKK doc-specific styles (page-local) */
+    .legal { max-width: 880px; margin: 0 auto; padding: 0 8px; }
+    .legal h2 { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 1.5rem; }
+    .legal h2:first-of-type { margin-top: 0; padding-top: 0; border-top: none; }
+    .legal h3 { font-size: 1.05rem; margin: 28px 0 10px; color: var(--ink); }
+    .legal p, .legal li { color: var(--text); line-height: 1.85; font-size: 1rem; }
+    .legal ul, .legal ol { padding-left: 24px; margin: 12px 0 16px; }
+    .legal li { margin-bottom: 8px; list-style: disc; }
+    .legal ol li { list-style: decimal; }
+    .legal table {
+      width: 100%; border-collapse: collapse; margin: 18px 0 24px;
+      font-size: .94rem;
+    }
+    .legal th, .legal td {
+      border: 1px solid var(--line); padding: 12px 14px; text-align: left; vertical-align: top;
+    }
+    .legal th { background: var(--bg-cream); font-family: 'Manrope', sans-serif; font-weight: 700; color: var(--ink); font-size: .88rem; letter-spacing: .04em; }
+    .legal .info-box {
+      background: var(--bg-cream);
+      border-left: 3px solid var(--gold);
+      padding: 22px 26px;
+      border-radius: 8px;
+      margin: 24px 0 32px;
+    }
+    .legal .info-box p:last-child { margin-bottom: 0; }
+    .legal .updated {
+      display: inline-block;
+      padding: 6px 14px;
+      background: rgba(201,169,97,.12);
+      color: var(--gold-deep);
+      font-family: 'Manrope', sans-serif;
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      border-radius: 999px;
+      margin-bottom: 32px;
+    }
+    .legal__toc {
+      background: var(--bg-cream);
+      padding: 28px 32px;
+      border-radius: 12px;
+      margin-bottom: 48px;
+      border: 1px solid var(--line);
+    }
+    .legal__toc h3 { margin-top: 0; font-family: 'Manrope', sans-serif; }
+    .legal__toc ol { padding-left: 20px; margin: 0; }
+    .legal__toc li { margin-bottom: 6px; }
+    .legal__toc a { color: var(--text); transition: color .2s; }
+    .legal__toc a:hover { color: var(--gold-deep); }
+  </style>
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__brand"><span style="animation-delay:.05s">A</span><span style="animation-delay:.15s">Y</span><span style="animation-delay:.25s">A</span><span style="animation-delay:.35s">S</span></div>
+      <div class="loader__bar"></div>
+    </div>
+  </div>
+
+  <div class="page-trans" id="pageTrans"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="nav scrolled" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark"><svg viewBox="0 0 40 40" width="38" height="38"><path d="M20 4 L36 34 H4 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 24 H26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+        <span class="brand__text"><strong>AYAS</strong><small>İnşaat Mühendislik</small></span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html" data-page="index">Anasayfa</a></li>
+        <li><a href="hakkimizda.html" data-page="hakkimizda">Hakkımızda</a></li>
+        <li><a href="hizmetler.html" data-page="hizmetler">Hizmetler</a></li>
+        <li><a href="projeler.html" data-page="projeler">Projeler</a></li>
+        <li><a href="iletisim.html" class="nav__cta magnetic">Teklif Al</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- SUBHERO -->
+  <section class="subhero">
+    <div class="subhero__bg" style="background-image:url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=2000&q=80')"></div>
+    <div class="subhero__overlay"></div>
+    <div class="container subhero__inner">
+      <div class="crumbs">
+        <a href="index.html">Anasayfa</a> › <span>KVKK Aydınlatma Metni</span>
+      </div>
+      <span class="eyebrow">Yasal Belge</span>
+      <h1>KVKK <span class="serif">Aydınlatma</span> Metni</h1>
+      <p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, kişisel verilerinizin işlenmesine ilişkin haklarınız ve bilgi alma süreciniz hakkında bilgilendirme.</p>
+    </div>
+  </section>
+
+  <!-- LEGAL CONTENT -->
+  <section class="section">
+    <div class="container">
+      <article class="legal">
+
+        <span class="updated">Son güncelleme: 06.06.2026</span>
+
+        <!-- INFO BOX: Veri Sorumlusu -->
+        <div class="info-box">
+          <h3 style="margin-top:0">Veri Sorumlusu Bilgileri</h3>
+          <p style="margin-bottom:8px"><strong>Ticaret Unvanı:</strong> [Ayas İnşaat Mühendislik Ltd. Şti.]</p>
+          <p style="margin-bottom:8px"><strong>MERSİS No:</strong> [0000-0000-0000-0000]</p>
+          <p style="margin-bottom:8px"><strong>Vergi Dairesi / No:</strong> [Vergi Dairesi Adı] / [Vergi Numarası]</p>
+          <p style="margin-bottom:8px"><strong>Adres:</strong> [Adres satırı 1], [Mahalle], [İlçe] / [İl]</p>
+          <p style="margin-bottom:8px"><strong>Telefon:</strong> +90 555 555 55 55</p>
+          <p style="margin-bottom:0"><strong>E-posta:</strong> kvkk@ayasinsaatmuhendislik.com</p>
+        </div>
+
+        <!-- TOC -->
+        <div class="legal__toc">
+          <h3>İçindekiler</h3>
+          <ol>
+            <li><a href="#m1">Veri Sorumlusu ve Tanımlar</a></li>
+            <li><a href="#m2">İşlenen Kişisel Veri Kategorileri</a></li>
+            <li><a href="#m3">Kişisel Verilerin İşlenme Amaçları</a></li>
+            <li><a href="#m4">Kişisel Verilerin Toplama Yöntemleri ve Hukuki Sebepleri</a></li>
+            <li><a href="#m5">Kişisel Verilerin Aktarılması</a></li>
+            <li><a href="#m6">Kişisel Verilerin Saklama Süreleri</a></li>
+            <li><a href="#m7">Veri Güvenliği</a></li>
+            <li><a href="#m8">İlgili Kişinin Hakları (KVKK Madde 11)</a></li>
+            <li><a href="#m9">Başvuru Yöntemi</a></li>
+            <li><a href="#m10">Çerez Politikası</a></li>
+            <li><a href="#m11">Aydınlatma Metninin Yürürlüğü ve Güncellenmesi</a></li>
+          </ol>
+        </div>
+
+        <!-- M1 -->
+        <h2 id="m1">1. Veri Sorumlusu ve Tanımlar</h2>
+        <p>
+          İşbu Aydınlatma Metni, 6698 sayılı <strong>Kişisel Verilerin Korunması Kanunu</strong> ("KVKK")
+          ile ilgili mevzuat çerçevesinde, <strong>[Ayas İnşaat Mühendislik Ltd. Şti.]</strong>
+          ("Ayas İnşaat Mühendislik", "Şirket" veya "Veri Sorumlusu") tarafından, kişisel verilerinizin
+          işlenmesine ilişkin olarak sizleri (kişisel verisi işlenen gerçek kişiler – "İlgili Kişi")
+          bilgilendirmek amacıyla hazırlanmıştır.
+        </p>
+
+        <h3>Tanımlar</h3>
+        <ul>
+          <li><strong>Kişisel Veri:</strong> Kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgi.</li>
+          <li><strong>Özel Nitelikli Kişisel Veri:</strong> Irk, etnik köken, sağlık, biyometrik veriler gibi KVKK Madde 6'da sayılan veriler.</li>
+          <li><strong>İlgili Kişi:</strong> Kişisel verisi işlenen gerçek kişi (siz).</li>
+          <li><strong>Veri Sorumlusu:</strong> Kişisel verilerin işlenme amaçlarını ve vasıtalarını belirleyen, veri kayıt sisteminin kurulmasından ve yönetilmesinden sorumlu olan tüzel kişi (Ayas İnşaat Mühendislik).</li>
+          <li><strong>Açık Rıza:</strong> Belirli bir konuya ilişkin, bilgilendirilmeye dayanan ve özgür iradeyle açıklanan onay.</li>
+          <li><strong>Kurul:</strong> Kişisel Verileri Koruma Kurulu.</li>
+        </ul>
+
+        <!-- M2 -->
+        <h2 id="m2">2. İşlenen Kişisel Veri Kategorileri</h2>
+        <p>Şirketimiz tarafından, sunulan hizmetlerin niteliği ve İlgili Kişi'nin Şirket'le olan ilişkisine bağlı olarak aşağıdaki kişisel veri kategorileri işlenebilmektedir:</p>
+
+        <table>
+          <thead>
+            <tr><th>Veri Kategorisi</th><th>Veri Türleri</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Kimlik Bilgileri</td><td>Ad, soyad, T.C. kimlik numarası (gerektiğinde), doğum tarihi</td></tr>
+            <tr><td>İletişim Bilgileri</td><td>Telefon numarası, e-posta, ikamet/iş adresi</td></tr>
+            <tr><td>Müşteri İşlem Bilgileri</td><td>Sözleşme bilgileri, hizmet talebi içeriği, proje detayları, ödeme bilgileri</td></tr>
+            <tr><td>Lokasyon Bilgileri</td><td>Keşif yapılacak arsanın veya yapının konum bilgileri</td></tr>
+            <tr><td>Görsel Kayıtlar</td><td>Şantiye / yapı fotoğrafları (kimlik içermeyen yapı görselleri)</td></tr>
+            <tr><td>İşlem Güvenliği</td><td>IP adresi, log kayıtları, çerez bilgileri (web sitesi ziyaretlerinde)</td></tr>
+            <tr><td>Pazarlama Bilgileri</td><td>Bülten / kampanya tercih bilgileri (yalnızca açık rıza ile)</td></tr>
+          </tbody>
+        </table>
+
+        <!-- M3 -->
+        <h2 id="m3">3. Kişisel Verilerin İşlenme Amaçları</h2>
+        <p>Kişisel verileriniz, KVKK'nın 4., 5. ve 6. maddelerine uygun olarak ve aşağıda belirtilen amaçlarla işlenmektedir:</p>
+        <ul>
+          <li>Hizmet taleplerinizin (paket proje, statik hesap, EKB raporu, müteahhitlik) karşılanması ve teklif sunulması</li>
+          <li>Sözleşme süreçlerinin yürütülmesi, ifa edilmesi ve sözleşmesel yükümlülüklerin yerine getirilmesi</li>
+          <li>Faturalandırma, muhasebe ve finansal yükümlülüklerin yerine getirilmesi</li>
+          <li>İlgili kamu kurumlarına (Belediye, İl Müdürlükleri, İnşaat Mühendisleri Odası, Çevre/Şehircilik Bakanlığı vb.) yasal bildirimlerin yapılması</li>
+          <li>Yapı ruhsatı, iskân ve EKB gibi resmi belge süreçlerinin yürütülmesi</li>
+          <li>İletişim taleplerinizin yanıtlanması ve müşteri memnuniyetinin ölçülmesi</li>
+          <li>Şirketimizin hukuki, ticari ve iş sürekliliği güvenliğinin sağlanması</li>
+          <li>Açık rızanız olduğu takdirde, tanıtım, pazarlama, kampanya ve bülten faaliyetlerinin yürütülmesi</li>
+          <li>Yetkili mercilerin talepleri doğrultusunda gerekli bilgi ve belgelerin temin edilmesi</li>
+        </ul>
+
+        <!-- M4 -->
+        <h2 id="m4">4. Kişisel Verilerin Toplama Yöntemleri ve Hukuki Sebepleri</h2>
+
+        <h3>4.1 Toplama Yöntemleri</h3>
+        <p>Kişisel verileriniz aşağıdaki yöntemlerle toplanabilmektedir:</p>
+        <ul>
+          <li>Web sitemiz üzerinden doldurduğunuz iletişim, teklif veya başvuru formları</li>
+          <li>Telefon, e-posta, WhatsApp veya yüz yüze yapılan iletişim/görüşmeler</li>
+          <li>Sözleşme imza süreçleri ve evraklarınız</li>
+          <li>Web sitesi ziyaretlerinde otomatik toplanan teknik veriler (çerezler, log kayıtları)</li>
+          <li>Kamu kurumları ve resmi kayıtlar (tapu, MERSİS, İMO vb.) üzerinden alınan bilgiler</li>
+        </ul>
+
+        <h3>4.2 Hukuki Sebepler</h3>
+        <p>Kişisel verileriniz, KVKK'nın 5. ve 6. maddelerinde belirtilen aşağıdaki hukuki sebeplerden bir veya birkaçına dayalı olarak işlenmektedir:</p>
+        <ul>
+          <li>Kanunlarda açıkça öngörülmesi (KVKK md. 5/2-a)</li>
+          <li>Sözleşmenin kurulması veya ifası için zorunlu olması (KVKK md. 5/2-c)</li>
+          <li>Şirketimizin hukuki yükümlülüklerini yerine getirebilmesi için zorunlu olması (KVKK md. 5/2-ç)</li>
+          <li>Bir hakkın tesisi, kullanılması veya korunması için zorunlu olması (KVKK md. 5/2-e)</li>
+          <li>Temel hak ve özgürlüklerinize zarar vermemek kaydıyla, Şirketimizin meşru menfaatleri için zorunlu olması (KVKK md. 5/2-f)</li>
+          <li>Yukarıdaki hukuki sebeplerden hiçbiri yoksa, açık rızanızın alınması (KVKK md. 5/1)</li>
+        </ul>
+
+        <!-- M5 -->
+        <h2 id="m5">5. Kişisel Verilerin Aktarılması</h2>
+        <p>Kişisel verileriniz, KVKK md. 8 ve md. 9 kapsamında, yukarıda belirtilen amaçların yerine getirilmesi için aşağıdaki taraflara aktarılabilir:</p>
+        <ul>
+          <li><strong>Yetkili Kamu Kurum ve Kuruluşları:</strong> Belediye, Çevre Şehircilik ve İklim Değişikliği Bakanlığı, İnşaat Mühendisleri Odası, SGK, vergi daireleri, mahkemeler, kolluk birimleri</li>
+          <li><strong>İş Ortaklarımız:</strong> Yapı denetim firmaları, mali müşavirler, hukuk büroları, mimari / mekanik / elektrik proje müşavirleri (yalnızca proje gerekleri ölçüsünde)</li>
+          <li><strong>Hizmet Sağlayıcılar:</strong> E-posta, sunucu, çağrı merkezi, web hosting ve yazılım hizmeti veren tedarikçiler (gizlilik sözleşmesi imzalanmış olanlar)</li>
+          <li><strong>Bankalar ve Finans Kuruluşları:</strong> Ödeme ve faturalandırma işlemleri için zorunlu olduğu ölçüde</li>
+        </ul>
+        <p>Yurt dışına aktarım söz konusu olduğunda, KVKK md. 9'da öngörülen şartlara ve Kişisel Verileri Koruma Kurulu kararlarına tam uyum sağlanır.</p>
+
+        <!-- M6 -->
+        <h2 id="m6">6. Kişisel Verilerin Saklama Süreleri</h2>
+        <p>Kişisel verileriniz, ilgili mevzuatta öngörülen veya işlenme amaçlarının gerektirdiği süreler boyunca saklanır. Belli başlı saklama süreleri:</p>
+        <table>
+          <thead><tr><th>Veri Türü</th><th>Saklama Süresi</th></tr></thead>
+          <tbody>
+            <tr><td>Sözleşme ve müşteri kayıtları</td><td>10 yıl (Türk Borçlar Kanunu ve TTK gereği)</td></tr>
+            <tr><td>Vergi ve muhasebe belgeleri</td><td>5–10 yıl (VUK ve TTK gereği)</td></tr>
+            <tr><td>Proje ve teknik dosyalar</td><td>15 yıl (yapı sorumluluğu mevzuatı gereği)</td></tr>
+            <tr><td>Web sitesi iletişim formu verileri</td><td>İlgili görüşme tamamlandıktan sonra 2 yıl</td></tr>
+            <tr><td>Pazarlama izinleri</td><td>İzin geri alınana kadar</td></tr>
+            <tr><td>Çerez bilgileri</td><td>Çerez politikasında belirtilen süreler</td></tr>
+          </tbody>
+        </table>
+        <p>Saklama süresi sona eren kişisel veriler, KVKK md. 7 ve Kişisel Verilerin Silinmesi, Yok Edilmesi veya Anonim Hale Getirilmesi Hakkında Yönetmelik uyarınca, ilk periyodik imha tarihinde silinir, yok edilir veya anonim hale getirilir.</p>
+
+        <!-- M7 -->
+        <h2 id="m7">7. Veri Güvenliği</h2>
+        <p>Şirketimiz, KVKK md. 12 kapsamında, kişisel verilerinizin hukuka aykırı erişimini, ifşasını, değiştirilmesini veya kaybolmasını önlemek için her türlü <strong>idari ve teknik tedbiri</strong> almaktadır:</p>
+        <ul>
+          <li>SSL/TLS şifreleme ile veri iletimi</li>
+          <li>Erişim yetkilendirme ve kullanıcı bazlı yetki yönetimi</li>
+          <li>Düzenli güvenlik denetimleri ve log kayıt incelemeleri</li>
+          <li>Personel için KVKK farkındalık eğitimleri ve gizlilik taahhütleri</li>
+          <li>İşlenmesi gereken verilerle sınırlı kalma (veri minimizasyonu) ilkesi</li>
+          <li>Yedekleme ve felaket kurtarma süreçleri</li>
+        </ul>
+
+        <!-- M8 -->
+        <h2 id="m8">8. İlgili Kişinin Hakları (KVKK Madde 11)</h2>
+        <p>KVKK'nın 11. maddesi uyarınca, Veri Sorumlusu'na başvurarak aşağıdaki haklarınızı kullanabilirsiniz:</p>
+        <ol>
+          <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme</li>
+          <li>Kişisel verileriniz işlenmişse buna ilişkin bilgi talep etme</li>
+          <li>Kişisel verilerinizin işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme</li>
+          <li>Yurt içinde veya yurt dışında kişisel verilerinizin aktarıldığı üçüncü kişileri bilme</li>
+          <li>Kişisel verilerinizin eksik veya yanlış işlenmiş olması hâlinde bunların düzeltilmesini isteme</li>
+          <li>KVKK md. 7'de öngörülen şartlar çerçevesinde kişisel verilerinizin silinmesini veya yok edilmesini isteme</li>
+          <li>(5) ve (6) numaralı bentler uyarınca yapılan işlemlerin, kişisel verilerinizin aktarıldığı üçüncü kişilere bildirilmesini isteme</li>
+          <li>İşlenen verilerinizin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme</li>
+          <li>Kişisel verilerinizin kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme</li>
+        </ol>
+
+        <!-- M9 -->
+        <h2 id="m9">9. Başvuru Yöntemi</h2>
+        <p>Yukarıda sayılan haklarınıza ilişkin taleplerinizi, "Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ"de belirtilen şartlara uygun olarak aşağıdaki yöntemlerden biri ile iletebilirsiniz:</p>
+        <ul>
+          <li><strong>Yazılı olarak:</strong> Kimliğinizi tevsik edici belgelerle birlikte, <em>[Adres satırı 1], [İlçe] / [İl]</em> adresine ıslak imzalı olarak elden veya noter aracılığıyla</li>
+          <li><strong>E-posta ile:</strong> Sistemimizde kayıtlı e-posta adresinizden <a href="mailto:kvkk@ayasinsaatmuhendislik.com">kvkk@ayasinsaatmuhendislik.com</a> adresine</li>
+          <li><strong>KEP üzerinden:</strong> Kayıtlı elektronik posta (KEP) adresinizden <em>[ayasinsaat@hs01.kep.tr]</em> adresine</li>
+        </ul>
+        <p>Başvurularınızda; ad, soyad, T.C. kimlik no, tebligata esas adres, e-posta/telefon ve talep konusu açıkça yer almalıdır. Başvurularınız, en geç <strong>30 (otuz) gün</strong> içinde ücretsiz olarak sonuçlandırılır. İşlemin ayrıca bir maliyet gerektirmesi hâlinde, Kişisel Verileri Koruma Kurulu'nca belirlenen tarifedeki ücret talep edilebilir.</p>
+
+        <!-- M10 -->
+        <h2 id="m10">10. Çerez Politikası</h2>
+        <p>Web sitemiz, kullanıcı deneyimini iyileştirmek ve site performansını ölçmek amacıyla çerezler (cookies) kullanır. Detaylı bilgi için lütfen <a href="cerez-politikasi.html">Çerez Politikamızı</a> inceleyiniz.</p>
+        <p>Tarayıcı ayarlarınızdan çerez tercihlerinizi her zaman değiştirebilir, çerezleri silebilir veya engelleyebilirsiniz. Zorunlu çerezler dışındaki çerezler, sizin onayınızla yüklenir.</p>
+
+        <!-- M11 -->
+        <h2 id="m11">11. Aydınlatma Metninin Yürürlüğü ve Güncellenmesi</h2>
+        <p>İşbu Aydınlatma Metni, web sitemizde yayımlandığı tarihte yürürlüğe girer. Şirketimiz, KVKK ve ilgili mevzuatta meydana gelebilecek değişiklikler veya iş süreçlerimizdeki güncellemeler doğrultusunda işbu metinde değişiklik yapma hakkını saklı tutar.</p>
+        <p>Güncel metin, daima bu sayfada yayımlanır. Önemli değişiklik olması hâlinde, web sitemizden duyuru yapılır.</p>
+
+        <div class="info-box" style="margin-top:48px">
+          <p><strong>İletişim:</strong> KVKK kapsamındaki tüm sorularınız ve başvurularınız için bizimle <a href="mailto:kvkk@ayasinsaatmuhendislik.com">kvkk@ayasinsaatmuhendislik.com</a> üzerinden iletişime geçebilirsiniz.</p>
+          <p style="margin-bottom:0; font-size:.88rem; color:var(--muted)">
+            <em>İşbu Aydınlatma Metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu ile ilgili ikincil mevzuat ve Kişisel Verileri Koruma Kurulu kararları esas alınarak hazırlanmıştır.
+            Tüm placeholder ([…]) alanları, şirketinizin gerçek kuruluş bilgileriyle doldurulmalıdır.
+            Yayımdan önce KVKK uyumluluğu konusunda bir hukuk müşavirinden onay almanız tavsiye edilir.</em>
+          </p>
+        </div>
+
+      </article>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <a href="index.html" class="brand">
+          <span class="brand__mark"><svg viewBox="0 0 40 40" width="36" height="36"><path d="M20 4 L36 34 H4 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 24 H26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+          <span class="brand__text"><strong>AYAS</strong><small>İnşaat Mühendislik</small></span>
+        </a>
+        <p>Mühendislik disiplininin ve saha tecrübesinin buluştuğu yer. Sağlam yapı, güvenli yarın.</p>
+      </div>
+      <div class="footer__col"><h4>Hizmetler</h4><ul>
+        <li><a href="hizmetler.html#paket-proje">Paket Proje</a></li>
+        <li><a href="hizmetler.html#statik-hesap">Statik Hesap</a></li>
+        <li><a href="hizmetler.html#ekb-raporu">EKB Raporu</a></li>
+        <li><a href="hizmetler.html#muteahhitlik">Müteahhitlik</a></li>
+      </ul></div>
+      <div class="footer__col"><h4>Kurumsal</h4><ul>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="projeler.html">Projeler</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="kvkk.html">KVKK Aydınlatma Metni</a></li>
+        <li><a href="cerez-politikasi.html">Çerez Politikası</a></li>
+      </ul></div>
+      <div class="footer__col"><h4>İletişim &amp; Yasal</h4><ul class="footer__legal">
+        <li>📞 +90 555 555 55 55</li>
+        <li>✉ info@ayasinsaatmuhendislik.com</li>
+        <li>📍 [Adres satırı 1], [İlçe] / [İl]</li>
+        <li>Ticaret Unvanı: [Ayas İnşaat Mühendislik Ltd. Şti.]</li>
+        <li>MERSİS No: [0000-0000-0000-0000]</li>
+        <li>İMO Sicil No: [00000] · YMYB No: [0000000]</li>
+      </ul></div>
+    </div>
+    <div class="container footer__bottom">
+      <small>© <span id="year"></span> Ayas İnşaat Mühendislik. Tüm hakları saklıdır.</small>
+      <small>Designed with precision.</small>
+    </div>
+  </footer>
+
+  <a href="#" class="to-top" id="toTop" aria-label="Yukarı çık" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

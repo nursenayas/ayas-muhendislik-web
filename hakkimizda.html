@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ayas İnşaat Mühendislik — Mühendis kurucu, vizyon, değerler ve süreç. Kim olduğumuzu ve neden güvenebileceğinizi öğrenin." />
+  <meta name="theme-color" content="#0A1A2F" />
+  <title>Hakkımızda · Ayas İnşaat Mühendislik</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&family=Fraunces:ital,wght@1,400;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__brand" aria-label="Ayas">
+        <span style="animation-delay:.05s">A</span><span style="animation-delay:.15s">Y</span><span style="animation-delay:.25s">A</span><span style="animation-delay:.35s">S</span>
+      </div>
+      <div class="loader__bar"></div>
+    </div>
+  </div>
+
+  <div class="page-trans" id="pageTrans"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAV -->
+  <nav class="nav scrolled" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark"><svg viewBox="0 0 40 40" width="38" height="38"><path d="M20 4 L36 34 H4 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 24 H26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+        <span class="brand__text"><strong>AYAS</strong><small>İnşaat Mühendislik</small></span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html" data-page="index">Anasayfa</a></li>
+        <li><a href="hakkimizda.html" data-page="hakkimizda">Hakkımızda</a></li>
+        <li><a href="hizmetler.html" data-page="hizmetler">Hizmetler</a></li>
+        <li><a href="projeler.html" data-page="projeler">Projeler</a></li>
+        <li><a href="iletisim.html" class="nav__cta magnetic">Teklif Al</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- SUBHERO -->
+  <section class="subhero">
+    <div class="subhero__bg" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=2000&q=80')"></div>
+    <div class="subhero__overlay"></div>
+    <div class="container subhero__inner">
+      <div class="crumbs">
+        <a href="index.html">Anasayfa</a> › <span>Hakkımızda</span>
+      </div>
+      <span class="eyebrow">Kim olduğumuzu öğrenin</span>
+      <h1>Mühendislik <span class="serif">disiplini</span>, saha tecrübesi.</h1>
+      <p>Ayas İnşaat Mühendislik; teknik bilgi ile sahanın gerçeklerini bir araya getirerek
+      proje sahiplerine sözlü değil, yazılı güvence sunmak için kuruldu.</p>
+    </div>
+  </section>
+
+  <!-- FOUNDER -->
+  <section class="section">
+    <div class="container">
+      <div class="founder">
+        <div class="founder__photo image-reveal" style="background-image:url('https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="founder__text">
+          <span class="eyebrow">Kurucu Mühendis</span>
+          <h2>İnş. Müh. <span class="serif">[Adınız Soyadınız]</span></h2>
+          <p class="lede">
+            "Bir yapıyı inşa etmek; betonun, çeliğin, malzemenin ötesinde bir
+            <strong>söz vermek</strong> demektir. Verdiğimiz sözün hesabını
+            müşterimize, kanuna ve kendi mühendislik vicdanımıza vermek zorundayız.
+            Ayas İnşaat Mühendislik tam da bu sorumluluk anlayışıyla kuruldu."
+          </p>
+          <ul class="teaser__list" style="margin-top:24px">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+              <div><strong>İnşaat Mühendisleri Odası Üyesi</strong><span>Sicil No: [00000]</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+              <div><strong>EKB Uzmanı</strong><span>Çevre, Şehircilik ve İklim Değişikliği Bakanlığı onaylı</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+              <div><strong>YMYB Sahibi</strong><span>Yapı Müteahhitliği Yetki Belgesi No: [0000000]</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>
+              <div><strong>[Üniversite Adı], İnşaat Mühendisliği Bölümü</strong><span>Mezuniyet [2012] · Yüksek Lisans: Yapı Mühendisliği</span></div>
+            </li>
+          </ul>
+          <p class="founder__sig">~ [Adınız Soyadınız]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow eyebrow--center">Değerlerimiz</span>
+        <h2>Her işimize <span class="serif">rehberlik</span> eden ilkeler.</h2>
+      </div>
+      <div class="values__grid">
+        <div class="value">
+          <div class="value__num">01</div>
+          <h3>Şeffaflık</h3>
+          <p>Her kalem masraf, her gecikme nedeni, her teknik karar müşteriyle açıkça paylaşılır.</p>
+        </div>
+        <div class="value">
+          <div class="value__num">02</div>
+          <h3>Sorumluluk</h3>
+          <p>Sözleşmeye bağlı kalmak ahlaki bir tutum değil, profesyonel bir yükümlülüktür.</p>
+        </div>
+        <div class="value">
+          <div class="value__num">03</div>
+          <h3>Mühendislik</h3>
+          <p>Her karar bilimsel hesaba, yönetmeliğe ve oda standartlarına dayanır.</p>
+        </div>
+        <div class="value">
+          <div class="value__num">04</div>
+          <h3>Güvenlik</h3>
+          <p>Sahada işçi, yapıda kullanıcı güvenliği — her kararın merkezindedir.</p>
+        </div>
+        <div class="value">
+          <div class="value__num">05</div>
+          <h3>Süreklilik</h3>
+          <p>Teslim tarihi bitiş değil, başlangıç. Garanti süresince yanınızdayız.</p>
+        </div>
+        <div class="value">
+          <div class="value__num">06</div>
+          <h3>Yenilik</h3>
+          <p>BIM, performans bazlı tasarım, enerji verimliliği — güncel mühendislik yaklaşımları.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow eyebrow--center">Yolculuğumuz</span>
+        <h2>Adım adım <span class="serif">kuruluşumuz</span>.</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__year">2012</div>
+          <h3>Mezuniyet</h3>
+          <p>İnşaat Mühendisliği lisans eğitimi tamamlandı. Yapı statiği uzmanlık tercihi.</p>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__year">2014–2020</div>
+          <h3>Saha Tecrübesi</h3>
+          <p>Önde gelen müteahhitlik firmalarında şantiye şefliği ve proje yöneticiliği.</p>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__year">2021</div>
+          <h3>İhtisas</h3>
+          <p>Yüksek lisans tamamlandı. EKB ve performans analizi uzmanlık sertifikaları.</p>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__year">2024</div>
+          <h3>Ayas İnşaat Mühendislik</h3>
+          <p>Bağımsız mühendislik ve müteahhitlik firması olarak Ayas kuruldu.</p>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__year">2025+</div>
+          <h3>Vizyon</h3>
+          <p>Bölgesinde "güvenin mühendisliği" denildiğinde akla gelen ilk marka olmak.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="cta-band__bg"></div>
+    <div class="container cta-band__inner">
+      <span class="eyebrow eyebrow--center">Bir Sonraki Adım</span>
+      <h2>Projenizin başında <span class="serif">olmamızı</span> ister misiniz?</h2>
+      <p>Ücretsiz keşif, ön bütçe ve teknik öneri için iletişime geçin.</p>
+      <div class="cta-band__buttons">
+        <a href="iletisim.html" class="btn btn--primary magnetic">Bizimle İletişime Geç</a>
+        <a href="hizmetler.html" class="btn btn--ghost">Hizmetlerimizi Gör</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <a href="index.html" class="brand">
+          <span class="brand__mark"><svg viewBox="0 0 40 40" width="36" height="36"><path d="M20 4 L36 34 H4 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 24 H26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+          <span class="brand__text"><strong>AYAS</strong><small>İnşaat Mühendislik</small></span>
+        </a>
+        <p>Mühendislik disiplininin ve saha tecrübesinin buluştuğu yer. Sağlam yapı, güvenli yarın.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Hizmetler</h4>
+        <ul>
+          <li><a href="hizmetler.html#paket-proje">Paket Proje</a></li>
+          <li><a href="hizmetler.html#statik-hesap">Statik Hesap</a></li>
+          <li><a href="hizmetler.html#ekb-raporu">EKB Raporu</a></li>
+          <li><a href="hizmetler.html#muteahhitlik">Müteahhitlik</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Kurumsal</h4>
+        <ul>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="projeler.html">Projeler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+          <li><a href="kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="kvkk.html#m10">Çerez Politikası</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>İletişim &amp; Yasal</h4>
+        <ul class="footer__legal">
+          <li>📞 +90 555 555 55 55</li>
+          <li>✉ info@ayasinsaatmuhendislik.com</li>
+          <li>📍 [Adres satırı 1], [İlçe] / [İl]</li>
+          <li>Ticaret Unvanı: [Ayas İnşaat Mühendislik Ltd. Şti.]</li>
+          <li>MERSİS No: [0000-0000-0000-0000]</li>
+          <li>İMO Sicil No: [00000] · YMYB No: [0000000]</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <small>© <span id="year"></span> Ayas İnşaat Mühendislik. Tüm hakları saklıdır.</small>
+      <small>Designed with precision.</small>
+    </div>
+  </footer>
+
+  <a href="#" class="to-top" id="toTop" aria-label="Yukarı çık" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
